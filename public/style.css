@@ -1,0 +1,20 @@
+.col-5{
+    background-color: pink;
+}
+
+.col{
+    background-color: yellow;
+}
+
+.box{
+    background-color: #f6fffa;
+}
+
+.highlight{
+    color: blueviolet;
+}
+
+.btn-hover-demo:hover{
+    background-color: white;
+    color: green;
+}
